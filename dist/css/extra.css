@@ -1,0 +1,16 @@
+/* extra.css: small additions on top of the exported Webflow CSS (css/webflow.css). */
+
+/* Marquee: site.js duplicates each logo list so it can loop without a gap. */
+.brands_list { flex: none; }
+.brands_list.is-clone { margin-left: 0; }
+
+/* SplitText wrappers should never change layout. */
+.home-header_heading div,
+.navbar_link-text div,
+.footer_brand div { will-change: transform, opacity; }
+
+/* Contact form success/fail states (Webflow's runtime used to toggle these). */
+.w-form-done, .w-form-fail { display: none; }
+
+/* Background video without Webflow's runtime. */
+.w-background-video > video { object-fit: cover; }
